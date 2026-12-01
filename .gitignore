@@ -1,0 +1,37 @@
+# Keil MDK build outputs
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.sct
+*.dep
+*.lnp
+*.bak
+*.iex
+*.htm
+
+# Keil per-user / per-machine project files
+*.uvoptx
+*.uvguix.*
+*.uvgui.*
+JLinkLog.txt
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Never commit credentials
+*.env
+*.key
+*.pem
+*_secret.*
